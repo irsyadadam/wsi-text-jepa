@@ -1,0 +1,22 @@
+{
+ "fold": 4,
+ "gpu": 1,
+ "epochs": 100,
+ "bs": 128,
+ "lr": 0.00015,
+ "wd": 0.05,
+ "ema": [
+  0.996,
+  1.0
+ ],
+ "max_tiles": 256,
+ "max_text": 64,
+ "d": 768,
+ "depth": 8,
+ "seed": 0,
+ "tag": "jepa",
+ "workers": 10,
+ "threads": 4,
+ "n_train": 9035,
+ "n_val": 475
+}
